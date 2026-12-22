@@ -1,0 +1,29 @@
+THE PLAYBACK TEST (AlterioProductions)
+Works with Claude, or any AI that can read pictures. Change the words in [brackets].
+
+1. RECORD
+Press Play in Studio and record 10 to 20 seconds of one thing: a crash, a reward, the first screen.
+Any screen recorder works.
+
+2. CUT IT INTO FRAMES
+Easiest: pause the video about once a second and screenshot it, in order.
+Faster, with the free tool ffmpeg, this makes one picture with 12 frames, one a second:
+ffmpeg -i playtest.mp4 -vf "fps=1,scale=640:-2,tile=3x4" -frames:v 1 frames.jpg
+For something fast, use fps=4.
+
+3. ASK (attach the frames)
+These are frames from one playtest, in order.
+Go frame by frame. What looks wrong, and in which frame?
+If you cannot see it, say so.
+
+This is what should happen: [one line].
+Look for: things that vanish or pop in, anything blocking the view, damage that does not show, text that is cut off or too small, and moments where nothing changes.
+Rank the problems by how much a player would notice.
+
+4. FIX, FILM AGAIN
+Fix the top one. Record the same thing again. Send the new frames with the same prompt.
+
+GOOD TO KNOW
+- Frames have no sound, and anything between two frames is missed.
+- It can be wrong. Open the frame it names and look before you change code.
+- Cut out chat and player names before you share a recording.

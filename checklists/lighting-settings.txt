@@ -1,0 +1,29 @@
+WARM SUNSET LIGHTING (AlterioProductions)
+A starting point, not a rule. Every map is different, so adjust by eye.
+
+HOW TO USE IT
+In Studio's Explorer, click Lighting and set ClockTime.
+Then use the + next to Lighting to add the three objects below, if you do not have them already.
+Change your existing ones rather than adding second copies.
+
+Lighting
+  ClockTime 16.4            late afternoon: longer, softer-looking shadows
+
+Atmosphere                  makes far things fade
+  Density 0.3
+  Haze 1.5
+  Glare 0.4
+  Color 255, 205, 160
+  Decay 170, 120, 90
+
+ColorCorrectionEffect       a small lift in colour
+  Saturation 0.2
+  Contrast 0.1
+
+BloomEffect                 a soft glow on bright parts; keep it low
+  Intensity 0.4
+  Threshold 1.2
+
+CHECK IT
+[ ] Take a picture before and after from the same spot.
+[ ] Look at it on a phone. Text and enemies must still be easy to see.

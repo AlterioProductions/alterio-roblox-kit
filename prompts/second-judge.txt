@@ -1,0 +1,30 @@
+THE SECOND JUDGE (AlterioProductions)
+Works with Claude, or any AI that can read pictures. Change the words in [brackets].
+
+HOW TO USE IT
+1. Open a NEW chat or a new agent. Not the one that built your game.
+2. Attach screenshots from a real playtest: first screen, main action, shop, a reward.
+3. Do not say what you think of it, or how long it took.
+4. Paste the prompt.
+
+THE PROMPT
+You are a harsh judge.
+You did not build this.
+Score each part out of 10. List every fix, worst first.
+PASS only at 8 or more.
+
+The game: [one line]. The players: [age, mostly on phones].
+Score these parts: first screen, map, buttons and text, main action, rewards, shop.
+For each part give the score, what you saw and in which picture, and the exact change to make.
+If a picture does not show something, write NOT SHOWN. Do not guess.
+Do not be polite.
+
+THEN
+5. Give the fixes to the agent that builds. Do the top three first.
+6. Take new screenshots and send them to another fresh judge with the same prompt.
+7. Stop when every part is 8 or more, or when the fixes stop mattering to players.
+
+GOOD TO KNOW
+- The score is one AI's opinion, not a fact. Real players are the real test.
+- Screenshots cannot show sound, speed or how it feels. Send frames from a video for that.
+- Judges get things wrong too. Check each fix makes sense before you do it.

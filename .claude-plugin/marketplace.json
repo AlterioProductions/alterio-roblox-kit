@@ -1,0 +1,12 @@
+{
+  "name": "alterioproductions",
+  "owner": { "name": "AlterioProductions" },
+  "metadata": { "description": "Tools for making Roblox games with AI." },
+  "plugins": [
+    {
+      "name": "alterio-roblox-kit",
+      "source": "./",
+      "description": "Skills, prompts, checklists and code for making Roblox games with AI."
+    }
+  ]
+}

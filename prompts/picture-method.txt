@@ -1,0 +1,31 @@
+THE PICTURE METHOD (AlterioProductions)
+Works with Claude, or any AI that can read pictures. Change the words in [brackets].
+
+BEFORE YOU START
+- Take one clear screenshot of a menu you like.
+- Take one of your own menu now, so you can compare later.
+- Use the picture for its rules only. Do not copy another game's art, icons, names or text.
+
+PROMPT 1: FIND THE RULES (attach the picture)
+Use this picture for layout and style only.
+List its rules: colours with codes, sizes, text, buttons.
+Then wait.
+
+Read the list and fix anything wrong. Colour codes read from a picture are close, not exact.
+
+PROMPT 2: BUILD YOURS
+Use those rules to build the [shop] for my Roblox game, [one line about your game].
+Use my own icons: [list them]. Leave a labelled empty space for any that are missing.
+Put every colour and size in one Theme ModuleScript.
+Make it work on a phone first: nothing off the edge, and nothing under the move stick, the jump button or Roblox's top bar.
+Prices must come from the product itself, not typed in.
+
+PROMPT 3: IMPROVE IT (attach a new screenshot of yours)
+This is mine now.
+Go through your list of rules one at a time. Say if mine follows it, and what to change if not.
+Say where mine is too close to the reference, and how to make it more our own.
+Order the changes by how much a player would notice them.
+Fix the top five, then ask me for a new screenshot.
+
+Repeat prompt 3 until the list is short. Ours took a lot of rounds.
+Always check it yourself on a phone.

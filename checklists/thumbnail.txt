@@ -1,0 +1,24 @@
+THUMBNAIL CHECKLIST (AlterioProductions)
+
+1. One character, doing one thing
+[ ] One character, big, doing what the player does in your game.
+[ ] No second scene or row of extra items.
+[ ] It shows what is really in the game.
+
+2. Three words, max
+[ ] Three words or fewer, or none. (Our rule, not a Roblox limit.)
+[ ] Big, thick letters with a dark outline.
+
+3. Clear bottom
+[ ] Nothing important along the bottom. Roblox can cover it with things like the player count.
+
+4. The shrink test
+[ ] Shrink it to about 150 pixels wide.
+[ ] Can you still tell what you do in the game? If not, cut something.
+
+5. Upload it right
+[ ] 16:9, ideally 1920 x 1080, and under 3 MB for the Home page.
+[ ] Turn on 2 to 5 thumbnails on the Home Page tab. Roblox then tests them and shows each player the one that suits them.
+[ ] Keep several on, rather than picking one winner.
+
+Source: Roblox docs, "Thumbnails": https://create.roblox.com/docs/production/publishing/thumbnails

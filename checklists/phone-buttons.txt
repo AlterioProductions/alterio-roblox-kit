@@ -1,0 +1,22 @@
+PHONE BUTTON CHECKLIST (AlterioProductions)
+
+1. Corners empty
+[ ] Nothing of yours in the bottom left. The thumbstick lives there.
+[ ] Nothing of yours in the bottom right. The jump button lives there.
+[ ] No important text there either. Thumbs cover it.
+
+2. Menus on the side edges
+[ ] Shop, Index, Friends, Daily: in a column on the left or right edge.
+[ ] The buttons they press most sit lowest, just above the controls, where a thumb still reaches.
+[ ] An action button (sprint, attack) goes next to the jump button, not on top of it.
+[ ] Check a tablet too. A button that is easy to reach on a phone can be too far on a big screen.
+
+3. Middle clear
+[ ] No permanent buttons over the character or where the player is looking.
+[ ] Buttons you only need sometimes appear only then. Use a ProximityPrompt for doors and chests.
+
+4. Test it
+[ ] Turn on the device emulator in Studio and try a small phone and a tablet.
+[ ] Then play on a real phone for five minutes. Every time you open a menu by accident, move that button.
+
+Source: Roblox docs, "Position and size UI objects": https://create.roblox.com/docs/ui/position-and-size
